@@ -3,7 +3,7 @@
 **Carlos Alberto Segura Oliva** · Arquivista Técnico Institucional · Curitiba, PR, Brasil
 Formação: Arquivologia e Ciências da Informação · Pós-graduação em Gestão Empresarial
 
-> Este repositório documenta minha atuação em 2026 na **AMEP – Agência de Assuntos Metropolitanos do Paraná** na estruturação de dois sistemas institucionais: o **Acervo Unificado** e o **Módulo de Arquivo no AMEP Connect**. Os dados foram sanitizados: sem dados pessoais, sem números de protocolos internos e sem conteúdo de documentos institucionais.
+> Este repositório documenta minha atuação em 2026 na **AMEP – Agência de Assuntos Metropolitanos do Paraná** na estruturação de dois sistemas institucionais: o **Acervo Unificado** e o **Módulo de Arquivo no AMEP Connect**. Os dados foram sanitizados: sem dados pessoais de terceiros e sem conteúdo de documentos institucionais. O único número de protocolo citado é o da solicitação do módulo de Arquivo, para conferência no eProtocolo.
 
 ---
 
