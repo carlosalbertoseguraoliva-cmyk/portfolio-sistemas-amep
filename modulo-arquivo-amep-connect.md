@@ -123,15 +123,15 @@ A consulta mostra dados de cadastro, órgão de origem, interessados e andamento
 
 **Card "Arquivo AMEP" na página inicial do AMEP Connect**, ao lado dos demais módulos institucionais.
 
-![Página inicial do AMEP Connect com o card Arquivo AMEP em destaque](img/amep-connect-card-arquivo.png)
+![Página inicial do AMEP Connect com o card Arquivo AMEP em destaque](amep-connect-card-arquivo.png)
 
 **Vista geral do módulo:** avisos, indicadores de empréstimos e solicitações, acesso ao acervo, ciclo de vida documental, referência normativa e apoio. Os itens com cadeado exigem liberação de acesso.
 
-![Vista geral do módulo Arquivo AMEP](img/modulo-arquivo-visao-geral.png)
+![Vista geral do módulo Arquivo AMEP](modulo-arquivo-visao-geral.png)
 
 **Avisos, informações gerais e base legal.**
 
-![Avisos e base legal do módulo Arquivo AMEP](img/modulo-arquivo-avisos.png)
+![Avisos e base legal do módulo Arquivo AMEP](modulo-arquivo-avisos.png)
 
 ## Competências aplicadas
 

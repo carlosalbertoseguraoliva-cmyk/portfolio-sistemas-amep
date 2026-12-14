@@ -91,15 +91,15 @@ Minha conta é de **Administrador**, por ser quem realiza os registros, cadastro
 
 **Consulta unificada dos acervos:** tela inicial com os quatro tipos de acervo (Livros, Mapas, Projar e Projen).
 
-![Consulta unificada dos acervos](img/acervo-cadastro.png)
+![Consulta unificada dos acervos](acervo-cadastro.png)
 
 **Cadastro e edição:** consulta de livros com filtros de busca e botões de cadastrar e editar.
 
-![Consulta de livros com os botões Cadastrar e Editar](img/acervo-edicao.png)
+![Consulta de livros com os botões Cadastrar e Editar](acervo-edicao.png)
 
 **Histórico de alterações e relatórios:** filtros por ação, schema, usuário e período, totais por tipo de ação e opções de imprimir e exportar CSV.
 
-![Histórico de alterações com impressão e exportação em CSV](img/acervo-relatorio.png)
+![Histórico de alterações com impressão e exportação em CSV](acervo-relatorio.png)
 
 ## Competências aplicadas
 
